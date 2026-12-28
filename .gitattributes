@@ -1,0 +1,6 @@
+# Evidence must stay byte-identical. Without this, Git on Windows can convert
+# line endings and break the SHA-256 recorded in case/chain-of-custody.md.
+artifacts/* -text
+*.py  text eol=lf
+*.md  text eol=lf
+output/*.csv text eol=lf
